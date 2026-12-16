@@ -19,30 +19,30 @@
 <rect x="190" y="80" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="80" width="768.3" height="34" rx="9" fill="#4285F4"/>
 <text x="970.3" y="104.0" font-size="19" font-weight="bold" fill="#1a2332">9.85</text>
-<text x="202" y="131" font-size="12" fill="#778">positive control</text>
+<text x="202" y="131" font-size="12" fill="#778">Google · positive control (Pro 구독)</text>
 <text x="176" y="161.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332">🥈 Claude 기본</text>
 <rect x="190" y="138" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="138" width="760.5" height="34" rx="9" fill="#D97757"/>
 <text x="962.5" y="162.0" font-size="19" font-weight="bold" fill="#1a2332">9.75</text>
-<text x="202" y="189" font-size="12" fill="#778">무료</text>
+<text x="202" y="189" font-size="12" fill="#778">Anthropic · 무료</text>
 <text x="176" y="219.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332">🥉 버드</text>
 <rect x="190" y="196" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="196" width="744.9" height="34" rx="9" fill="#03C75A"/>
 <text x="946.9" y="220.0" font-size="19" font-weight="bold" fill="#1a2332">9.55</text>
-<text x="202" y="247" font-size="12" fill="#778">무료 · HyperCLOVA X</text>
+<text x="202" y="247" font-size="12" fill="#778">NAVER · 무료 · HyperCLOVA X</text>
 <text x="176" y="277.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> ChatGPT 기본</text>
 <rect x="190" y="254" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="254" width="659.1" height="34" rx="9" fill="#10A37F"/>
 <text x="861.1" y="278.0" font-size="19" font-weight="bold" fill="#1a2332">8.45</text>
-<text x="202" y="305" font-size="12" fill="#778">무료</text>
+<text x="202" y="305" font-size="12" fill="#778">OpenAI · 무료</text>
 <text x="176" y="335.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> 이음큐브</text>
 <rect x="190" y="312" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="312" width="608.4" height="34" rx="9" fill="#7C4DFF"/>
 <text x="810.4" y="336.0" font-size="19" font-weight="bold" fill="#1a2332">7.80</text>
-<text x="202" y="363" font-size="12" fill="#778">무료 · 모두의 AI</text>
+<text x="202" y="363" font-size="12" fill="#778">KT 컨소시엄 · 무료 · 모두의 AI</text>
 <text x="176" y="393.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> 톡톡박사</text>
 <rect x="190" y="370" width="780" height="34" rx="9" fill="#e6ebf2"/>
 <rect x="190" y="370" width="585.0" height="34" rx="9" fill="#E8C400"/>
 <text x="787.0" y="394.0" font-size="19" font-weight="bold" fill="#1a2332">7.50</text>
-<text x="202" y="421" font-size="12" fill="#778">무료 · 모두의 AI, 7문항 참가</text>
+<text x="202" y="421" font-size="12" fill="#778">카카오 컨소시엄 · 무료 · 모두의 AI, 7문항 참가</text>
 </svg>
