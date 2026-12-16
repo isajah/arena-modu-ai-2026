@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" font-family="sans-serif">
+<rect width="1100" height="560" fill="white"/>
+<text x="550.0" y="28" text-anchor="middle" font-size="19" font-weight="bold">문항별 점수 (10점 만점)</text>
+<line x1="50" y1="470.0" x2="1080" y2="470.0" stroke="#ddd"/>
+<text x="42" y="474.0" text-anchor="end" font-size="12" fill="#555">0</text>
+<line x1="50" y1="386.0" x2="1080" y2="386.0" stroke="#ddd"/>
+<text x="42" y="390.0" text-anchor="end" font-size="12" fill="#555">2</text>
+<line x1="50" y1="302.0" x2="1080" y2="302.0" stroke="#ddd"/>
+<text x="42" y="306.0" text-anchor="end" font-size="12" fill="#555">4</text>
+<line x1="50" y1="218.0" x2="1080" y2="218.0" stroke="#ddd"/>
+<text x="42" y="222.0" text-anchor="end" font-size="12" fill="#555">6</text>
+<line x1="50" y1="134.0" x2="1080" y2="134.0" stroke="#ddd"/>
+<text x="42" y="138.0" text-anchor="end" font-size="12" fill="#555">8</text>
+<line x1="50" y1="50.0" x2="1080" y2="50.0" stroke="#ddd"/>
+<text x="42" y="54.0" text-anchor="end" font-size="12" fill="#555">10</text>
+<rect x="54.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="69.8" y="92.0" width="14.1" height="378.0" fill="#D97757"/>
+<rect x="85.7" y="470.0" width="14.1" height="0.0" fill="#10A37F"/>
+<rect x="101.5" y="92.0" width="14.1" height="378.0" fill="#7C4DFF"/>
+<rect x="117.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<text x="140.2" y="466" text-anchor="middle" font-size="11" fill="#c00">×</text>
+<text x="101.5" y="490" text-anchor="middle" font-size="13">1 논리</text>
+<rect x="157.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="172.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="188.7" y="134.0" width="14.1" height="336.0" fill="#10A37F"/>
+<rect x="204.5" y="50.0" width="14.1" height="420.0" fill="#7C4DFF"/>
+<rect x="220.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<rect x="236.2" y="218.0" width="14.1" height="252.0" fill="#FEE500"/>
+<text x="204.5" y="490" text-anchor="middle" font-size="13">2 수학</text>
+<rect x="260.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="275.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="291.7" y="50.0" width="14.1" height="420.0" fill="#10A37F"/>
+<rect x="307.5" y="50.0" width="14.1" height="420.0" fill="#7C4DFF"/>
+<rect x="323.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<text x="346.2" y="466" text-anchor="middle" font-size="11" fill="#c00">×</text>
+<text x="307.5" y="490" text-anchor="middle" font-size="13">3 코딩</text>
+<rect x="363.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="378.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="394.7" y="92.0" width="14.1" height="378.0" fill="#10A37F"/>
+<rect x="410.5" y="176.0" width="14.1" height="294.0" fill="#7C4DFF"/>
+<rect x="426.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<rect x="442.2" y="218.0" width="14.1" height="252.0" fill="#FEE500"/>
+<text x="410.5" y="490" text-anchor="middle" font-size="13">4 한국어</text>
+<rect x="466.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="481.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="497.7" y="50.0" width="14.1" height="420.0" fill="#10A37F"/>
+<rect x="513.5" y="155.0" width="14.1" height="315.0" fill="#7C4DFF"/>
+<rect x="529.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<rect x="545.2" y="218.0" width="14.1" height="252.0" fill="#FEE500"/>
+<text x="513.5" y="490" text-anchor="middle" font-size="13">5 환각</text>
+<rect x="569.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="584.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="600.7" y="50.0" width="14.1" height="420.0" fill="#10A37F"/>
+<rect x="616.5" y="50.0" width="14.1" height="420.0" fill="#7C4DFF"/>
+<rect x="632.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<rect x="648.2" y="50.0" width="14.1" height="420.0" fill="#FEE500"/>
+<text x="616.5" y="490" text-anchor="middle" font-size="13">6 JSON</text>
+<rect x="672.0" y="92.0" width="14.1" height="378.0" fill="#4285F4"/>
+<rect x="687.8" y="92.0" width="14.1" height="378.0" fill="#D97757"/>
+<rect x="703.7" y="113.0" width="14.1" height="357.0" fill="#10A37F"/>
+<rect x="719.5" y="176.0" width="14.1" height="294.0" fill="#7C4DFF"/>
+<rect x="735.3" y="71.0" width="14.1" height="399.0" fill="#03C75A"/>
+<rect x="751.2" y="218.0" width="14.1" height="252.0" fill="#FEE500"/>
+<text x="719.5" y="490" text-anchor="middle" font-size="13">7 창의성</text>
+<rect x="775.0" y="71.0" width="14.1" height="399.0" fill="#4285F4"/>
+<rect x="790.8" y="71.0" width="14.1" height="399.0" fill="#D97757"/>
+<rect x="806.7" y="50.0" width="14.1" height="420.0" fill="#10A37F"/>
+<rect x="822.5" y="155.0" width="14.1" height="315.0" fill="#7C4DFF"/>
+<rect x="838.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<rect x="854.2" y="113.0" width="14.1" height="357.0" fill="#FEE500"/>
+<text x="822.5" y="490" text-anchor="middle" font-size="13">8 번역</text>
+<rect x="878.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="893.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="909.7" y="50.0" width="14.1" height="420.0" fill="#10A37F"/>
+<rect x="925.5" y="50.0" width="14.1" height="420.0" fill="#7C4DFF"/>
+<rect x="941.3" y="50.0" width="14.1" height="420.0" fill="#03C75A"/>
+<text x="964.2" y="466" text-anchor="middle" font-size="11" fill="#c00">×</text>
+<text x="925.5" y="490" text-anchor="middle" font-size="13">9 데이터</text>
+<rect x="981.0" y="50.0" width="14.1" height="420.0" fill="#4285F4"/>
+<rect x="996.8" y="50.0" width="14.1" height="420.0" fill="#D97757"/>
+<rect x="1012.7" y="92.0" width="14.1" height="378.0" fill="#10A37F"/>
+<rect x="1028.5" y="470.0" width="14.1" height="0.0" fill="#7C4DFF"/>
+<rect x="1044.3" y="218.0" width="14.1" height="252.0" fill="#03C75A"/>
+<rect x="1060.2" y="50.0" width="14.1" height="420.0" fill="#FEE500"/>
+<text x="1028.5" y="490" text-anchor="middle" font-size="13">10 함정</text>
+<text x="550.0" y="512" text-anchor="middle" font-size="12" fill="#c00">× = 미참가 (톡톡박사 입력창 1000자 제한 등)</text>
+<rect x="50" y="532" width="14" height="14" fill="#4285F4"/>
+<text x="69" y="544" font-size="13">Gemini Neon</text>
+<rect x="249" y="532" width="14" height="14" fill="#D97757"/>
+<text x="268" y="544" font-size="13">Claude 기본</text>
+<rect x="420" y="532" width="14" height="14" fill="#10A37F"/>
+<text x="439" y="544" font-size="13">ChatGPT 기본</text>
+<rect x="605" y="532" width="14" height="14" fill="#7C4DFF"/>
+<text x="624" y="544" font-size="13">이음큐브</text>
+<rect x="706" y="532" width="14" height="14" fill="#03C75A"/>
+<text x="725" y="544" font-size="13">버드</text>
+<rect x="779" y="532" width="14" height="14" fill="#FEE500"/>
+<text x="798" y="544" font-size="13">톡톡박사</text>
+</svg>
