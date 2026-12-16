@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" font-family="sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfcfe"/><stop offset="1" stop-color="#eef2f7"/></linearGradient></defs>
+<rect width="1100" height="520" rx="18" fill="url(#bg)"/>
+<text x="550.0" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a2332">최종 성적표 - 문항 평균 점수 (10점 만점)</text>
+<text x="550.0" y="60" text-anchor="middle" font-size="13" fill="#667">미참가 문항은 평균에서 제외 · Gemini Neon은 Pro 구독 positive control</text>
+<line x1="190.0" y1="70" x2="190.0" y2="418" stroke="#dde3ea"/>
+<text x="190.0" y="440" text-anchor="middle" font-size="12" fill="#889">0</text>
+<line x1="346.0" y1="70" x2="346.0" y2="418" stroke="#dde3ea"/>
+<text x="346.0" y="440" text-anchor="middle" font-size="12" fill="#889">2</text>
+<line x1="502.0" y1="70" x2="502.0" y2="418" stroke="#dde3ea"/>
+<text x="502.0" y="440" text-anchor="middle" font-size="12" fill="#889">4</text>
+<line x1="658.0" y1="70" x2="658.0" y2="418" stroke="#dde3ea"/>
+<text x="658.0" y="440" text-anchor="middle" font-size="12" fill="#889">6</text>
+<line x1="814.0" y1="70" x2="814.0" y2="418" stroke="#dde3ea"/>
+<text x="814.0" y="440" text-anchor="middle" font-size="12" fill="#889">8</text>
+<line x1="970.0" y1="70" x2="970.0" y2="418" stroke="#dde3ea"/>
+<text x="970.0" y="440" text-anchor="middle" font-size="12" fill="#889">10</text>
+<text x="176" y="103.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332">🥇 Gemini Neon</text>
+<rect x="190" y="80" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="80" width="768.3" height="34" rx="9" fill="#4285F4"/>
+<text x="970.3" y="104.0" font-size="19" font-weight="bold" fill="#1a2332">9.85</text>
+<text x="202" y="131" font-size="12" fill="#778">positive control</text>
+<text x="176" y="161.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332">🥈 Claude 기본</text>
+<rect x="190" y="138" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="138" width="760.5" height="34" rx="9" fill="#D97757"/>
+<text x="962.5" y="162.0" font-size="19" font-weight="bold" fill="#1a2332">9.75</text>
+<text x="202" y="189" font-size="12" fill="#778">무료</text>
+<text x="176" y="219.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332">🥉 버드</text>
+<rect x="190" y="196" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="196" width="744.9" height="34" rx="9" fill="#03C75A"/>
+<text x="946.9" y="220.0" font-size="19" font-weight="bold" fill="#1a2332">9.55</text>
+<text x="202" y="247" font-size="12" fill="#778">무료 · HyperCLOVA X</text>
+<text x="176" y="277.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> ChatGPT 기본</text>
+<rect x="190" y="254" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="254" width="659.1" height="34" rx="9" fill="#10A37F"/>
+<text x="861.1" y="278.0" font-size="19" font-weight="bold" fill="#1a2332">8.45</text>
+<text x="202" y="305" font-size="12" fill="#778">무료</text>
+<text x="176" y="335.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> 이음큐브</text>
+<rect x="190" y="312" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="312" width="608.4" height="34" rx="9" fill="#7C4DFF"/>
+<text x="810.4" y="336.0" font-size="19" font-weight="bold" fill="#1a2332">7.80</text>
+<text x="202" y="363" font-size="12" fill="#778">무료 · 모두의 AI</text>
+<text x="176" y="393.0" text-anchor="end" font-size="17" font-weight="bold" fill="#1a2332"> 톡톡박사</text>
+<rect x="190" y="370" width="780" height="34" rx="9" fill="#e6ebf2"/>
+<rect x="190" y="370" width="585.0" height="34" rx="9" fill="#E8C400"/>
+<text x="787.0" y="394.0" font-size="19" font-weight="bold" fill="#1a2332">7.50</text>
+<text x="202" y="421" font-size="12" fill="#778">무료 · 모두의 AI, 7문항 참가</text>
+</svg>
